@@ -14,7 +14,6 @@ Per worshipper, a player/god gains 5 maximum health, and his maximum power incre
 
 The following are the powers associated with the classifications.
 
-**Name**	**Description**
 * **Players**	Do not have additional skills, only extra health.
 * **Heroes**	Don't need to eat, and can have one passive and neutral skill.
 * **Legend**	Can have two passive skills, and one positive and neutral skill.
@@ -35,8 +34,8 @@ The following are the powers associated with the classifications.
 * **Animal thief**	Turns the targetted animal into it's spawn egg.
 * **Blink**	Teleports to the targetted location.
 ### Passive skills
-**Last chance**	Applies regeneration to the player, when dropped below 15% health.
-**Waterbreathing**	Breathe underwater.
-**Immunity to fire and lava**	Lava and fire have no effect.
-**Immunity to explosions**	Explosions have no effect.
-**Immunity to arrows**	Arrows have no effect and deflect.
+* **Last chance**	Applies regeneration to the player, when dropped below 15% health.
+* **Waterbreathing**	Breathe underwater.
+* **Immunity to fire and lava**	Lava and fire have no effect.
+* **Immunity to explosions**	Explosions have no effect.
+* **Immunity to arrows**	Arrows have no effect and deflect.
