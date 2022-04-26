@@ -1,8 +1,8 @@
 ## Altars
-There are 4 tiers of altars, in order of strength: Coal, Iron, Gold, Diamond. A player may construct their altar by placing the respective block, followed by a sign placed on the block, with [Altar] written on it. Different altar types
+There are 4 tiers of altars, in order of strength: Coal, Iron, Gold, and Diamond. A player may construct their altar by placing the respective block, followed by a sign placed on the block, with [Altar] written on it. Different altar types
 
 ## Mechanics
-Per worshipper, a player/god gains 5 maximum health, and his maximum power increases with 20 points. Here are the default classifications. When changing classification, an additional bonus is granted.
+Per worshipper, a player/god gains 5 maximum health, and his maximum power increases by 20 points. Here are the default classifications. When changing classification, an additional bonus is granted.
 
 * **Player**	0-5
 * **Hero**	6-15
@@ -14,15 +14,15 @@ Per worshipper, a player/god gains 5 maximum health, and his maximum power incre
 The following are the powers associated with the classifications.
 
 * **Players**	Do not have additional skills, only extra health.
-* **Heroes**	Don't need to eat, and can have one passive and neutral skill.
-* **Legend**	Can have two passive skills, and one positive and neutral skill.
-* **Demigods**	Can have up to two passive and neutral skills, one positive skill, and one agressive.
-* **Gods**	Gods and up have the power of creation: The ability to use the creative menu and convert their energy back to physcical items. A black- or whitelist can be used. Bedrock is disabled, by default. Can have two passive skills, two positive and neutral skills, and one agressive.
-* **Ancients**	Can have three passive skills, two positive and neutral skills, and two agressive.
-### Agressive skills
+* **Heroes**	Don't need to eat and can have one passive and neutral skill.
+* **Legend**	Can have two passive skills and one positive and neutral skill.
+* **Demigods**	Can have up to two passive and neutral skills, one positive skill, and one aggressive.
+* **Gods**	Gods and up have the power of creation: The ability to use the creative menu and convert their energy back to physical items. A black- or whitelist can be used. Bedrock is disabled, by default. Can have two passive skills, two positive and neutral skills, and one aggressive.
+* **Ancients**	Can have three passive skills, two positive and neutral skills, and two aggressive.
+### Aggressive skills
 * **Skill**	**Effect**
 * **Explosion**	Creates an explosion where the player is aiming.
-* **Multibow**	Creates and fires multiple arrows in rapid succession.
+* **Multi bow**	Creates and fires multiple arrows in rapid succession.
 * **Raise dead**	Raise zombies, skeletons and pigmen where the player is aiming.
 * **Smite**	Strikes lightning where the player is looking.
 ### Positive skills
@@ -30,7 +30,7 @@ The following are the powers associated with the classifications.
 * **Green hand**	Acts very much the same as using bone meal.
 * **Feeding hand**	Feeds the targetted player or animal.
 ### Neutral skills
-* **Animal thief**	Turns the targetted animal into it's spawn egg.
+* **Animal thief**	Turns the targetted animal into its spawn egg.
 * **Blink**	Teleports to the targetted location.
 ### Passive skills
 * **Last chance**	Applies regeneration to the player, when dropped below 15% health.
