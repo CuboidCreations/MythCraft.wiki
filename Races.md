@@ -1,7 +1,7 @@
 ## Humans
 Humans are ordinary players. They don't differ from vanilla players.
 
-### Vampires
+## Vampires
 Vampires are creatures of the night. They feed upon the blood of the living.
 
 **[Active]**
@@ -28,7 +28,7 @@ Vampires are creatures of the night. They feed upon the blood of the living.
 
 * Vampirism is a disease, and all classes can be afflicted with it by being attacked by an undead enemy.
 
-### Mertouched
+## Mertouched
 Mertouched are creatures of the sea and waters. They prefer being underwater, but can also walk the earth. They are great builders.
 
 **[Active]**
@@ -43,7 +43,7 @@ Mertouched are creatures of the sea and waters. They prefer being underwater, bu
 * Can breathe underwater.
 * Break blocks normally in water. [Planned]
 
-### Elves
+## Elves
 Elves are elegant and magical beings. They live longer than other species and prefer building in high places. They are excellent thieves.
 
 **[Active]**
@@ -61,7 +61,7 @@ Elves are elegant and magical beings. They live longer than other species and pr
 
 * Weak to melee attacks.
 
-### Dwarves
+## Dwarves
 Dwarves are the tough creatures of the earth. They can deal with anything thrown at them. They make for both excellent miners, warriors, and builders.
 
 **[Active]**
@@ -78,7 +78,7 @@ Dwarves are the tough creatures of the earth. They can deal with anything thrown
 
 * Can't swim, and sink. [Planned]
 
-### Demons
+## Demons
 Demons are creatures of fire. They are swift like acrobats. They prefer being in the Nether. They make for awesome warriors and thieves.
 
 **[Active]**
@@ -102,7 +102,7 @@ Demons are creatures of fire. They are swift like acrobats. They prefer being in
 * Their ability to alter their momentum interferes with their blocking and archery capacities. (1)
 * Vampiric demons don't take burn damage in the sun. Instead, they are struck with Weakness II. [Planned]
 
-### Valkyries
+## Valkyries
 Valkyries are creatures of the sky. They somewhat lack interest in war, but they make outstanding archers, being able to shoot arrows faster than any other race. Their flight skill allows them to build things others can only dream of.
 
 **[Active]**
