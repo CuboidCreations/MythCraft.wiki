@@ -5,12 +5,12 @@ There are 4 tiers of altars, in order of strength: Coal, Iron, Gold, Diamond. A 
 Per worshipper, a player/god gains 5 maximum health, and his maximum power increases with 20 points. Here are the default classifications. When changing classification, an additional bonus is granted.
 
 **Classification**	**Worshippers**
-**Player**	0-5
-**Hero**	6-15
-**Legend**	16-35
-**Demigod**	36-60
-**God**	61-90
-**Ancient**	91+
+* **Player**	0-5
+* **Hero**	6-15
+* **Legend**	16-35
+* **Demigod**	36-60
+* **God**	61-90
+* **Ancient**	91+
 
 The following are the powers associated with the classifications.
 
