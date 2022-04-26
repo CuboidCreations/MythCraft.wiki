@@ -23,6 +23,7 @@ Vampires are creatures of the night. They feed upon the blood of the living.
 * Will burn in sunlight over light level 8, unless a potion of fire resistance is consumed.
 * Take more damage from wooden tools [Planned]
 * Are harmed greatly by holy water.
+
 **[Other]**
 
 * Vampirism is a disease, and all classes can be afflicted with it by being attacked by an undead enemy.
