@@ -1,4 +1,4 @@
-### Humans
+## Humans
 Humans are ordinary players. They don't differ from vanilla players.
 
 ### Vampires
