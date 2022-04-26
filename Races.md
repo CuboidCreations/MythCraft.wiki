@@ -12,12 +12,13 @@ Vampires are creatures of the night. They feed upon the blood of the living.
 * Corrupt tamed horses into their skeleton and zombie counterparts. (Rideable!)
 * Can't eat regular food without effects similar to eating zombie meat.
 
-[Passive]
+**[Passive]**
 
 * Can gain skills that prevent undead and later dread (scary) creatures from targetting them.
 * Don't have to breathe, and can thus stay under water indefinitely.
 * Have to fall further to take fall damage, levelable. [Planned]
-[Weakness]
+
+**[Weakness]**
 
 * Will burn in sunlight over light level 8, unless a potion of fire resistance is consumed.
 * Take more damage from wooden tools [Planned]
