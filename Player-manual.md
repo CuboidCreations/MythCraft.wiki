@@ -1,4 +1,3 @@
-# Player manual
 This page contains various instructions and answers to questions players may have. Most of the information is covered on the main page, but anything I couldn't quite squeeze in there, is listed here.
 
 ### Becoming a vampire
