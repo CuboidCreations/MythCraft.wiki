@@ -1,0 +1,1 @@
+After thinking for a while, I decided that allowing people to disable specific skills of this plugin would allow for unbalanced gameplay, and would do more harm than good. Therefore, I will limit the permissions to the essentials.
