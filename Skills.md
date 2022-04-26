@@ -1,19 +1,20 @@
-### Altars
-There are 4 tiers of altars, in order of strenght: Coal, Iron, Gold, Diamond. A player may construct their altar by placing the respective block, followed by a sign placed on the block, with [Altar] written on it. Different altar types
+## Altars
+There are 4 tiers of altars, in order of strength: Coal, Iron, Gold, Diamond. A player may construct their altar by placing the respective block, followed by a sign placed on the block, with [Altar] written on it. Different altar types
 
-### Mechanics
+## Mechanics
 Per worshipper, a player/god gains 5 maximum health, and his maximum power increases with 20 points. Here are the default classifications. When changing classification, an additional bonus is granted.
 
-Classification	Worshippers
+## Classification	##Worshippers
 Player	0-5
 Hero	6-15
 Legend	16-35
 Demigod	36-60
 God	61-90
 Ancient	91-...
+
 The following are the powers associated with the classifications.
 
-Name	Description
+### Name	### Description
 Players	Do not have additional skills, only extra health.
 Heroes	Don't need to eat, and can have one passive and neutral skill.
 Legend	Can have two passive skills, and one positive and neutral skill.
